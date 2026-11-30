@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Team - Fernanda Da Silva OT</title>
+    <meta name="description" content="Meet the team supporting Fernanda Da Silva Occupational Therapy, including Liam Da Silva and Jessica McGrath.">
+    <meta name="keywords" content="occupational therapy, pediatric therapy, GTA, Toronto, team, Liam Da Silva, Jessica McGrath">
+    <meta name="author" content="Fernanda Da Silva, OT Reg. (Ont.)">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon and icons -->
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="apple-touch-icon" href="images/icon.png">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preload" href="css/styles.css" as="style">
+</head>
+<body>
+    <!-- Header will be loaded dynamically by header-component.js -->
+
+    <main>
+        <!-- My Team Section -->
+        <section class="about-section main-page-section">
+            <div class="about-content">
+                <h1 class="team-page-title">My Team</h1>
+                <p class="team-page-subtitle">Meet the team supporting our practice. Select a team member to view their full profile.</p>
+
+                <div class="team-list">
+                    <!-- Team Member: Jessica McGrath (Placeholder) -->
+                    <article class="team-member-card">
+                        <button class="team-member-toggle" type="button" aria-expanded="false" aria-controls="team-body-jessica">
+                            <div class="team-member-summary">
+                                <div class="team-member-avatar team-member-avatar-placeholder" aria-hidden="true">JM</div>
+                                <div class="team-member-meta">
+                                    <h2>Jessica McGrath</h2>
+                                    <p class="team-member-role">Profile Coming Soon</p>
+                                </div>
+                            </div>
+                            <span class="team-toggle-indicator">
+                                <span class="team-toggle-label">View Profile</span>
+                                <svg class="team-toggle-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </button>
+
+                        <div id="team-body-jessica" class="team-member-body" hidden>
+                            <p class="lead">
+                                Bio and photo for Jessica McGrath are coming soon.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Team Member: Liam Da Silva -->
+                    <article class="team-member-card">
+                        <button class="team-member-toggle" type="button" aria-expanded="false" aria-controls="team-body-liam">
+                            <div class="team-member-summary">
+                                <img src="images/liam-da-silva.jpg"
+                                     alt="Liam Da Silva, BS &amp; BBA (Hons)"
+                                     class="team-member-avatar"
+                                     loading="eager">
+                                <div class="team-member-meta">
+                                    <h2>Liam Da Silva, BS &amp; BBA (Hons)</h2>
+                                    <p class="team-member-role">Practice Operations &amp; Clinic Support</p>
+                                </div>
+                            </div>
+                            <span class="team-toggle-indicator">
+                                <span class="team-toggle-label">View Profile</span>
+                                <svg class="team-toggle-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </button>
+
+                        <div id="team-body-liam" class="team-member-body" hidden>
+                            <p class="lead">
+                                Hi, I’m Liam! As a new dad and the husband working behind the scenes, my goal is to make your experience with our practice as seamless and stress-free as possible.
+                            </p>
+                            <p>
+                                By day, I’m a Senior Software Engineer at Wealthsimple. Here at the practice, I put my Business Administration and Computer Science degrees to work - handling payroll, admin support, Jane software troubleshooting, and helping families navigate financial questions related to insurance billing.
+                            </p>
+                            <p>
+                                Growing up in Zimbabwe, witnessing extreme poverty and financial injustice firsthand shaped my values and fuels my passion for partnering with organizations driving equity and social change. Don't hesitate to reach out if you want to partner with us.
+                            </p>
+                            <p>
+                                Outside of work and dad life, you’ll find me taking photos, flying a drone up the matterhorn, or diving into a five-hour board game with Fernanda. Feel free to reach out anytime you need a hand with clinic logistics!
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Fernanda Da Silva OT Reg. (Ont.)</p>
+    </footer>
+
+    <script src="js/header-component.js"></script>
+    <script src="js/team-accordion.js"></script>
+</body>
+</html>

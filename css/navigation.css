@@ -195,27 +195,23 @@
     }
     
     .nav-menu {
-        position: fixed;
-        top: var(--header-height);
+        display: none;
+        position: absolute;
+        top: 100%;
         left: 0;
         right: 0;
         max-height: calc(100vh - var(--header-height));
         overflow-y: auto;
-        background-color: var(--white);
+        background-color: #ffffff;
         box-shadow: 0 4px 20px var(--shadow-color);
         flex-direction: column;
         padding: var(--spacing-md) var(--spacing-lg);
         gap: 0;
-        transform: translateY(-100%);
-        opacity: 0;
-        visibility: hidden;
-        transition: transform var(--transition-normal), opacity var(--transition-normal), visibility var(--transition-normal);
+        z-index: 999;
     }
     
     .nav-menu.active {
-        transform: translateY(0);
-        opacity: 1;
-        visibility: visible;
+        display: flex;
     }
     
     .nav-menu li {
