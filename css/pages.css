@@ -200,6 +200,156 @@
     margin-bottom: 0;
 }
 
+/* My Team Page Additions */
+.team-page-title {
+    font-size: var(--font-size-4xl);
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.team-page-subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.team-member-card {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 8px 32px var(--shadow-color);
+    border: 1px solid rgba(139, 154, 122, 0.25);
+    overflow: hidden;
+    transition: box-shadow var(--transition-fast);
+}
+
+.team-member-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-xl);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+    transition: background-color var(--transition-fast);
+}
+
+.team-member-toggle:hover {
+    background-color: rgba(139, 154, 122, 0.06);
+}
+
+.team-member-toggle:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: -2px;
+}
+
+.team-member-summary {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    min-width: 0;
+}
+
+.team-member-avatar {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    border-radius: var(--border-radius-md);
+    object-fit: cover;
+    object-position: top center;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    transition: width var(--transition-normal), height var(--transition-normal), border-radius var(--transition-normal);
+}
+
+.team-member-card.expanded .team-member-avatar {
+    width: 220px;
+    height: 260px;
+    border-radius: var(--border-radius-lg);
+}
+
+.team-member-avatar-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-sage);
+    color: var(--primary-color);
+    font-size: var(--font-size-2xl);
+    font-weight: 600;
+    border: 1px solid rgba(139, 154, 122, 0.35);
+}
+
+.team-member-card.expanded .team-member-avatar-placeholder {
+    font-size: var(--font-size-4xl);
+}
+
+.team-member-meta {
+    min-width: 0;
+}
+
+.team-member-meta h2 {
+    font-size: var(--font-size-2xl);
+    color: var(--text-primary);
+    margin: 0 0 var(--spacing-xs) 0;
+}
+
+.team-member-role {
+    font-size: var(--font-size-base);
+    color: var(--primary-color);
+    font-weight: 600;
+    margin: 0;
+}
+
+.team-toggle-indicator {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    flex-shrink: 0;
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+}
+
+.team-toggle-chevron {
+    transition: transform var(--transition-fast);
+}
+
+.team-member-card.expanded .team-toggle-chevron {
+    transform: rotate(180deg);
+}
+
+.team-member-body {
+    padding: var(--spacing-xl);
+    border-top: 1px solid rgba(139, 154, 122, 0.2);
+}
+
+.team-member-body .lead,
+.team-member-body > p {
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: var(--spacing-lg);
+}
+
+.team-member-body > p:last-child {
+    margin-bottom: 0;
+}
+
+.team-section-heading {
+    font-size: var(--font-size-2xl);
+    color: var(--primary-color);
+    margin-top: var(--spacing-2xl);
+    margin-bottom: var(--spacing-md);
+}
+
 /* My Values Page Additions (reuses Services & Fees layout classes) */
 .values-intro-box p {
     text-align: center;
@@ -1083,11 +1233,48 @@
     }
     
     .about-text-intro h1,
+    .team-page-title,
     .services-content h1,
     .contact-content h1,
     .approach-content h1 {
         font-size: 1.75rem;
         margin-bottom: var(--spacing-lg);
+    }
+
+    .team-member-toggle {
+        padding: var(--spacing-lg);
+        flex-wrap: wrap;
+        gap: var(--spacing-md);
+    }
+
+    .team-member-avatar {
+        width: 72px;
+        height: 72px;
+    }
+
+    .team-member-card.expanded .team-member-summary {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .team-member-card.expanded .team-member-avatar {
+        width: 220px;
+        height: 260px;
+    }
+
+    .team-member-meta h2 {
+        font-size: var(--font-size-xl);
+    }
+
+    .team-toggle-indicator {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .team-member-body {
+        padding: var(--spacing-lg);
     }
     
     .about-text-intro h2 {
@@ -1095,19 +1282,21 @@
     }
     
     .expertise-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: var(--spacing-md);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--spacing-sm);
         justify-items: stretch;
     }
     
     /* Adjust expertise item sizing for mobile two-column layout */
     .expertise-item {
-        padding: var(--spacing-lg);
+        min-width: 0;
+        padding: var(--spacing-md);
         min-height: 100px;
+        overflow-wrap: break-word;
     }
     
     .expertise-item h3 {
-        font-size: var(--font-size-lg);
+        font-size: var(--font-size-base);
         line-height: var(--line-height-tight);
     }
     
