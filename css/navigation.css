@@ -178,8 +178,7 @@
     }
     
     .nav-logo {
-        display: flex; /* Show on mobile */
-        order: 3;
+        display: none;
     }
     
     .brand-text {
@@ -187,6 +186,7 @@
         position: absolute;
         left: 50%;
         transform: translateX(-50%);
+        white-space: nowrap;
     }
     
     .mobile-menu-toggle {

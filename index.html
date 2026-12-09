@@ -36,7 +36,7 @@
     <!-- Preload critical fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <!-- Structured Data for Search Sitelinks -->
     <script type="application/ld+json">
@@ -45,47 +45,38 @@
       "@type": "ItemList",
       "itemListElement": [
         { "@type": "SiteNavigationElement", "position": 1, "name": "Home", "url": "https://fernandaot.com/" },
-        { "@type": "SiteNavigationElement", "position": 2, "name": "About Me", "url": "https://fernandaot.com/about.html" },
-        { "@type": "SiteNavigationElement", "position": 3, "name": "Values & Approach", "url": "https://fernandaot.com/approach.html" },
-        { "@type": "SiteNavigationElement", "position": 4, "name": "My Team", "url": "https://fernandaot.com/team.html" },
-        { "@type": "SiteNavigationElement", "position": 5, "name": "Services & Fees", "url": "https://fernandaot.com/services.html" },
-        { "@type": "SiteNavigationElement", "position": 6, "name": "Contact Me", "url": "https://fernandaot.com/contact.html" }
+        { "@type": "SiteNavigationElement", "position": 2, "name": "About Us", "url": "https://fernandaot.com/about.html" },
+        { "@type": "SiteNavigationElement", "position": 3, "name": "Our Approach", "url": "https://fernandaot.com/approach.html" },
+        { "@type": "SiteNavigationElement", "position": 4, "name": "Services & Fees", "url": "https://fernandaot.com/services.html" },
+        { "@type": "SiteNavigationElement", "position": 5, "name": "Contact Us", "url": "https://fernandaot.com/contact.html" }
       ]
     }
     </script>
 </head>
-<body>
+<body class="home-editorial">
     <!-- Header will be loaded dynamically by header-component.js -->
 
     <main id="main-content">
-        <!-- Hero Section -->
-        <section class="hero-section" aria-labelledby="hero-title">
-            <div class="hero-title-box">
-                <h1 id="hero-title">Fernanda Da Silva Occupational Therapy</h1>
-            </div>
-            <div class="hero-content">
-                <div class="hero-text">
-                    <p class="hero-description">
-                        Hi there! I'm Fernanda, and I am a Registered Occupational Therapist with a passion for pediatrics. 
-                        My mission is to help kids participate in meaningful activities while valuing <strong>integrity</strong>, <strong>family-centered care</strong>, 
-                        and <strong>compassion</strong>.  If you are looking for support as a parent or need ongoing therapy for your child, you're in the right place!
+        <!-- Editorial Split Hero Section -->
+        <section class="editorial-hero" aria-labelledby="hero-title">
+            <div class="editorial-container editorial-hero-grid">
+                <div class="editorial-hero-text">
+                    <span class="editorial-eyebrow">Fernanda Da Silva &bull; OT Reg. (Ont.)</span>
+                    <h1 id="hero-title" class="editorial-display-h1">
+                        Pediatric occupational therapy for <span class="serif-italic">growing, thriving</span> kids.
+                    </h1>
+                    <p class="editorial-lead">
+                        Play-based therapy and parent consultation for babies, kids, and teens across West Toronto and Ontario &mdash; helping your child build confidence in everyday life.
                     </p>
-                    <p class="hero-description">
-                        I provide occupational therapy assessment and intervention for babies, kids, and teens in Ontario, 
-                        practicing in West Toronto. I also offer parent consultation sessions to share strategies 
-                        on supporting your child with a variety of needs. My therapeutic style is rooted in <strong>up-to-date research</strong> and 
-                        <strong>developmentally appropriate play</strong>, ensuring the most fun and effective experience for your child.
-                    </p>
-                    <div class="hero-cta">
+                    <div class="editorial-cta-row">
                         <a href="contact.html" class="cta-button primary">Get In Touch</a>
-                        <a href="services.html" class="cta-button secondary">View Services</a>
+                        <a href="services.html" class="editorial-link">Explore services <span aria-hidden="true">&rarr;</span></a>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <img src="images/fernanda-headshot.jpg" 
-                         alt="Fernanda Da Silva, Registered Occupational Therapist specializing in pediatric therapy" 
-                         class="headshot-fullscreen"
-                         width="600" 
+                <div class="editorial-hero-media">
+                    <img src="images/fernanda-headshot.jpg"
+                         alt="Fernanda Da Silva, Registered Occupational Therapist specializing in pediatric therapy"
+                         width="600"
                          height="800"
                          loading="eager">
                 </div>
@@ -93,154 +84,194 @@
         </section>
 
         <!-- Areas of Expertise Section -->
-        <section class="expertise-section" aria-labelledby="expertise-title">
-            <div class="expertise-content">
-                <h2 id="expertise-title">Areas of Expertise</h2>
-                <div class="expertise-grid" role="list">
-                    <!-- Most Popular Services First -->
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/603/603570.png" 
-                             alt="Pencil icon representing handwriting skills" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Handwriting</h3>
+        <section class="editorial-expertise" aria-labelledby="expertise-title">
+            <div class="editorial-container">
+                <div class="editorial-split-header">
+                    <div>
+                        <span class="editorial-eyebrow">Clinical Focus</span>
+                        <h2 id="expertise-title" class="editorial-display-h2">
+                            Areas of <span class="serif-italic">Expertise</span>
+                        </h2>
+                    </div>
+                    <a href="services.html" class="editorial-link">View services &amp; fees <span aria-hidden="true">&rarr;</span></a>
+                </div>
+
+                <div class="editorial-expertise-grid" role="list">
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/603/603570.png"
+                                 alt="Pencil icon representing handwriting skills"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Handwriting</h3>
+                        </div>
                         <p>Supporting children to develop proper handwriting skills, letter formation, pencil grip, and writing endurance for academic success.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/4593/4593762.png" 
-                             alt="Hand coordination icon representing fine motor skills" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Fine Motor Skills</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/4593/4593762.png"
+                                 alt="Hand coordination icon representing fine motor skills"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Fine Motor Skills</h3>
+                        </div>
                         <p>Enhancing hand strength, finger coordination, and dexterity through play-based activities to support self-care and academic tasks.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/10509/10509786.png" 
-                             alt="Sensory touch icon representing sensory processing" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Sensory Processing</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/10509/10509786.png"
+                                 alt="Sensory touch icon representing sensory processing"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Sensory Processing</h3>
+                        </div>
                         <p>Addressing sensory sensitivities, creating sensory diets, and developing personalized strategies to manage sensory needs.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/2515/2515183.png" 
-                             alt="Baby eating icon representing feeding and picky eating support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Feeding & Picky Eating</h3>
-                        <p>Supporting feeding development using the SOS Approach, addressing oral motor skills, and tackling food aversions.</p>
-                        <p>Specialized support for picky eaters from babies to school-aged children.</p>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/2515/2515183.png"
+                                 alt="Baby eating icon representing feeding and picky eating support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Feeding &amp; Picky Eating</h3>
+                        </div>
+                        <p>Supporting feeding development using the SOS Approach, addressing oral motor skills, and helping picky eaters from babies to school-aged children.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/6911/6911451.png" 
-                             alt="Emotional wellness icon representing emotional regulation" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Emotional Regulation</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/6911/6911451.png"
+                                 alt="Emotional wellness icon representing emotional regulation"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Emotional Regulation</h3>
+                        </div>
                         <p>Teaching children coping strategies, self-calming techniques, and emotional awareness to manage big feelings and behaviors.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/1516/1516777.png" 
-                             alt="Infinity symbol representing autism spectrum support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Autism</h3>
-                        <p>Supporting children with autism spectrum disorder and their families.</p>
-                        <p>Certified in the PLAY Project - a relationship-based early intervention program for children with autism.</p>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/1516/1516777.png"
+                                 alt="Infinity symbol representing autism spectrum support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Autism</h3>
+                        </div>
+                        <p>Supporting children with autism spectrum disorder and their families through the PLAY Project &mdash; a relationship-based early intervention program.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/16436/16436249.png" 
-                             alt="Focus target icon representing ADHD attention support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>ADHD</h3>
-                        <p>Supporting children with ADHD and their families through evidence-based strategies.</p>
-                        <p>Helping improve daily functioning and academic success through targeted interventions.</p>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/16436/16436249.png"
+                                 alt="Focus target icon representing ADHD attention support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>ADHD</h3>
+                        </div>
+                        <p>Supporting children with ADHD and their families through evidence-based strategies to improve daily functioning and academic success.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/658/658382.png" 
-                             alt="Children playing icon representing play skills" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Play Skills</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/658/658382.png"
+                                 alt="Children playing icon representing play skills"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Play Skills</h3>
+                        </div>
                         <p>Developing social play, imaginative play, turn-taking, and peer interaction skills that build friendships and communication.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/3771/3771417.png" 
-                             alt="School building icon representing school support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>School Support</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/3771/3771417.png"
+                                 alt="School building icon representing school support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>School Support</h3>
+                        </div>
                         <p>Providing classroom accommodations, organizational strategies, and collaboration with teachers to support academic and social success.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/7096/7096118.png" 
-                             alt="Calm meditation icon representing anxiety management" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Anxiety</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/7096/7096118.png"
+                                 alt="Calm meditation icon representing anxiety management"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Anxiety</h3>
+                        </div>
                         <p>Providing evidence-based strategies, coping skills, and environmental modifications to help children manage anxiety and build resilience.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/7769/7769659.png" 
-                             alt="Sleep icon representing sleep support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Sleep</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/7769/7769659.png"
+                                 alt="Sleep icon representing sleep support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Sleep</h3>
+                        </div>
                         <p>Helping children and families establish consistent bedtime routines, address sleep challenges, and improve sleep quality.</p>
                     </div>
-                    <div class="expertise-item" role="listitem">
-                        <img src="https://cdn-icons-png.flaticon.com/128/2306/2306677.png" 
-                             alt="Toilet training icon representing toileting support" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h3>Toileting</h3>
+                    <div class="editorial-expertise-item" role="listitem">
+                        <div class="editorial-expertise-head">
+                            <img src="https://cdn-icons-png.flaticon.com/128/2306/2306677.png"
+                                 alt="Toilet training icon representing toileting support"
+                                 class="editorial-expertise-icon"
+                                 width="36"
+                                 height="36"
+                                 loading="lazy">
+                            <h3>Toileting</h3>
+                        </div>
                         <p>Supporting families through toilet training, addressing sensory challenges, and developing independence in bathroom routines.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Editorial Philosophy Quote -->
+        <section class="editorial-quote" aria-label="Practice philosophy">
+            <div class="editorial-container editorial-quote-inner">
+                <blockquote>
+                    &ldquo;My mission is to help kids participate in meaningful activities while valuing integrity, family-centered care, and compassion.&rdquo;
+                </blockquote>
+                <cite>&mdash; Fernanda Da Silva, OT Reg. (Ont.)</cite>
+            </div>
+        </section>
 
-
-        <!-- Call to Action Section -->
-        <section class="cta-section" aria-labelledby="cta-title">
-            <div class="cta-content">
-                <h2 id="cta-title">Ready to Get Started?</h2>
-                <div class="cta-buttons">
-                    <a href="contact.html" class="cta-button primary" aria-describedby="cta-title">Contact Me</a>
-                    <a href="services.html" class="cta-button secondary" aria-describedby="cta-title">View Services</a>
+        <!-- Closing Call to Action Band -->
+        <section class="editorial-closing-cta" aria-labelledby="cta-title">
+            <div class="editorial-container editorial-closing-inner">
+                <span class="editorial-eyebrow">Get Started</span>
+                <h2 id="cta-title" class="editorial-display-h2">
+                    Ready to support your child's <span class="serif-italic">next step?</span>
+                </h2>
+                <div class="editorial-cta-row centered">
+                    <a href="contact.html" class="cta-button primary" aria-describedby="cta-title">Get In Touch</a>
+                    <a href="services.html" class="editorial-link" aria-describedby="cta-title">View services <span aria-hidden="true">&rarr;</span></a>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Fernanda Da Silva OT Reg. (Ont.)</p>
+        <p>Fernanda Da Silva OT Reg. (Ont.) &bull; <a href="mailto:hello@fernandaot.com">hello@fernandaot.com</a></p>
     </footer>
 
     <script src="js/header-component.js"></script>

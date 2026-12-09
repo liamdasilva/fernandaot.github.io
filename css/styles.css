@@ -1,7 +1,7 @@
 /* Main CSS Entry Point - Imports all modular CSS files */
 
-/* Display Font for Page Titles */
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap');
+/* Display & Editorial Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap');
 
 /* Base Styles - Variables, Reset, Typography */
 @import url('./base.css');

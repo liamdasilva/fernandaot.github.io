@@ -18,11 +18,10 @@ class HeaderComponent {
     getHeaderHTML() {
         const navItems = [
             { href: 'index.html', text: 'Home' },
-            { href: 'about.html', text: 'About Me' },
-            { href: 'approach.html', text: 'Values & Approach' },
-            { href: 'team.html', text: 'My Team' },
+            { href: 'about.html', text: 'About Us' },
+            { href: 'approach.html', text: 'Our Approach' },
             { href: 'services.html', text: 'Services & Fees' },
-            { href: 'contact.html', text: 'Contact Me' }
+            { href: 'contact.html', text: 'Contact Us' }
         ];
 
         const navItemsHTML = navItems.map(item => {
@@ -37,7 +36,7 @@ class HeaderComponent {
                         <a href="index.html" class="nav-logo" aria-label="Go to homepage">
                             <img src="images/icon.png" alt="Fernanda Da Silva OT logo" width="40" height="40">
                         </a>
-                        <a href="index.html" class="brand-text" aria-label="Go to homepage">Fernanda Da Silva</a>
+                        <a href="index.html" class="brand-text" aria-label="Go to homepage">Fernanda Da Silva OT</a>
                         <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
                             <span class="hamburger-line"></span>
                             <span class="hamburger-line"></span>

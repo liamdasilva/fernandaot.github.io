@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me - Fernanda Da Silva OT</title>
-    <meta name="description" content="Contact Fernanda Da Silva, Registered Occupational Therapist serving the Greater Toronto Area. Get in touch to discuss your child's needs.">
+    <title>Contact Us - Fernanda Da Silva OT</title>
+    <meta name="description" content="Contact Fernanda Da Silva Occupational Therapy serving West Toronto and Ontario. Email hello@fernandaot.com or book via Jane.">
     <meta name="keywords" content="contact occupational therapist, pediatric OT Toronto, GTA, consultation, occupational therapy services">
     <meta name="author" content="Fernanda Da Silva, OT Reg. (Ont.)">
     <meta name="robots" content="index, follow">
@@ -13,78 +13,84 @@
     <link rel="icon" type="image/png" href="images/icon.png">
     <link rel="apple-touch-icon" href="images/icon.png">
     
-    <link rel="stylesheet" href="css/styles.css">
     <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="editorial-page">
     <!-- Header will be loaded dynamically by header-component.js -->
 
-    <main>
-        <!-- Contact Section -->
-        <section class="contact-section main-page-section">
-            <div class="contact-content">
-                <h1>Contact Me</h1>
-                
-                <div class="contact-intro">
-                    <p class="lead">
-                        I would love to hear from you! Whether you have questions about <strong>occupational therapy</strong>, want to discuss <strong>your child's needs</strong>, 
-                        or are ready to <strong>schedule a consultation</strong>, I'm here to help guide you through the process.
-                    </p>
+    <main id="main-content">
+        <!-- 1. Editorial Page Header -->
+        <section class="editorial-page-header" aria-labelledby="contact-title">
+            <div class="editorial-container editorial-page-header-grid">
+                <div>
+                    <span class="editorial-eyebrow">Get In Touch</span>
+                    <h1 id="contact-title" class="editorial-display-h1">
+                        Contact <span class="serif-italic">Us</span>
+                    </h1>
                 </div>
+                <p class="editorial-lead editorial-header-lead">
+                    We would love to hear from you. Whether you have questions about occupational therapy, want to discuss your child&rsquo;s needs, or are ready to schedule a consultation, we&rsquo;re here to help guide you through the process.
+                </p>
+            </div>
+        </section>
 
-                <div class="contact-methods">
-                    <div class="contact-method">
-                        <img src="https://cdn-icons-png.flaticon.com/128/561/561127.png" 
-                             alt="Email envelope icon" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
+        <!-- 2. Contact Methods (3-Column Hairline Grid) -->
+        <section class="editorial-band-cream" aria-label="Contact options">
+            <div class="editorial-container">
+                <div class="editorial-contact-grid">
+                    <article class="editorial-contact-item">
+                        <span class="editorial-eyebrow">Direct Message</span>
                         <h2>Email</h2>
-                        <p><strong>fdasilvaot@gmail.com</strong></p>
-                        <p class="method-description">
-                            Email is the <strong>best way to reach me</strong>. I typically respond within <strong>24-48 hours</strong> during business days.
+                        <p class="editorial-contact-primary">
+                            <a href="mailto:hello@fernandaot.com" class="editorial-link">hello@fernandaot.com</a>
                         </p>
-                    </div>
-                    
-                    <div class="contact-method">
-                        <img src="https://cdn-icons-png.flaticon.com/128/597/597177.png" 
-                             alt="Phone icon" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
-                        <h2>Phone</h2>
-                        <p><strong>Available upon request</strong></p>
-                        <p class="method-description">
-                            Phone consultations available for <strong>existing clients</strong> and <strong>scheduled appointments</strong>.
+                        <p class="editorial-contact-desc">
+                            Email is the <strong>best way to reach us</strong>. We typically respond within <strong>24&ndash;48 hours</strong> during business days.
                         </p>
-                        <p class="method-description">I speak <strong>English</strong> and <strong>Spanish</strong>.</p>
-                    </div>
-                    
-                    <div class="contact-method">
-                        <img src="https://cdn-icons-png.flaticon.com/128/747/747310.png" 
-                             alt="Calendar availability icon" 
-                             class="pillar-icon"
-                             width="64" 
-                             height="64"
-                             loading="lazy">
+                    </article>
+
+                    <article class="editorial-contact-item">
+                        <span class="editorial-eyebrow">Online Scheduling</span>
+                        <h2>Book via Jane</h2>
+                        <div class="editorial-contact-primary">
+                            <iframe src="https://fernandaot.janeapp.com/embed/book_online"
+                                    title="Book Online with Jane"
+                                    frameborder="0"
+                                    scrolling="no"
+                                    width="177"
+                                    height="28"></iframe>
+                        </div>
+                        <p class="editorial-contact-desc">
+                            Schedule your complimentary <strong>20-minute consultation</strong>, assessment, or ongoing therapy directly online.
+                        </p>
+                    </article>
+
+                    <article class="editorial-contact-item">
+                        <span class="editorial-eyebrow">Clinic Schedule</span>
                         <h2>Availability</h2>
-                        <p><strong>Monday - Wednesday</strong></p>
-                        <p><strong>9:00am - 5:00pm</strong></p>
-                        <p class="method-description">
-                            Please note that I <strong>do not work on Thursdays or Fridays</strong>. I'm available for appointments and consultations <strong>Monday through Wednesday</strong>.
+                        <p class="editorial-contact-hours">
+                            Monday &ndash; Friday<br>
+                            9:00am &ndash; 5:00pm
                         </p>
-                    </div>
+                        <p class="editorial-contact-desc">
+                            We&rsquo;re available for appointments and consultations <strong>Monday through Friday</strong>.
+                        </p>
+                    </article>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Fernanda Da Silva OT Reg. (Ont.)</p>
+        <p>Fernanda Da Silva OT Reg. (Ont.) &bull; <a href="mailto:hello@fernandaot.com">hello@fernandaot.com</a></p>
     </footer>
 
     <script src="js/header-component.js"></script>
 </body>
-</html> 
+</html>
