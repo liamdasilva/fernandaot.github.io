@@ -492,20 +492,18 @@
     border-top: 1px solid rgba(58, 58, 42, 0.18);
 }
 
-.editorial-team-avatar {
-    width: 88px;
-    height: 88px;
+.editorial-team-photo {
+    width: 128px;
+    height: 128px;
     border-radius: 50%;
-    background-color: var(--light-sage);
-    border: 1px solid rgba(58, 58, 42, 0.18);
-    color: var(--text-primary);
-    font-family: var(--font-family-serif);
-    font-style: italic;
-    font-size: 1.85rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    object-fit: cover;
+    object-position: center top;
+    border: 1px solid rgba(58, 58, 42, 0.16);
     flex-shrink: 0;
+}
+
+.editorial-team-education {
+    margin-bottom: 0;
 }
 
 .editorial-team-info h3 {
