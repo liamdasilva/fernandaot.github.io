@@ -604,11 +604,11 @@
     text-align: right;
 }
 
-/* Contact Us: 3-Column Grid */
+/* Contact Us: 2-Column Grid */
 .editorial-contact-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--spacing-2xl);
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-3xl);
 }
 
 .editorial-contact-item {
