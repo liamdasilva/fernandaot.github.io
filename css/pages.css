@@ -604,21 +604,51 @@
     text-align: right;
 }
 
-/* Contact Us: 2-Column Grid */
+/* Contact Us: 3-Column Grid */
+.editorial-contact-band {
+    padding: var(--spacing-2xl) 0;
+}
+
 .editorial-contact-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--spacing-3xl);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-xl);
+    align-items: start;
+}
+
+.editorial-email-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+}
+
+.editorial-copy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+    background: none;
+    border: none;
+    padding: 0.2rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color var(--transition-fast);
+}
+
+.editorial-copy-btn:hover {
+    color: var(--primary-color);
 }
 
 .editorial-contact-item {
     border-top: 1px solid rgba(58, 58, 42, 0.18);
     padding-top: var(--spacing-lg);
+    min-width: 0;
 }
 
 .editorial-contact-item h2 {
     font-family: var(--font-family-base);
-    font-size: 1.35rem;
+    font-size: clamp(1.15rem, 1.5vw, 1.35rem);
     font-weight: 500;
     color: var(--text-primary);
     margin-bottom: var(--spacing-md);

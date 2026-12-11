@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Fernanda Da Silva OT</title>
-    <meta name="description" content="Contact Fernanda Da Silva Occupational Therapy serving West Toronto and Ontario. Email hello@fernandaot.com for referrals and inquiries.">
+    <meta name="description" content="Contact Fernanda Da Silva Occupational Therapy serving West Toronto and Ontario. Email hello@fernandaot.com for inquiries or book a consultation online.">
     <meta name="keywords" content="contact occupational therapist, pediatric OT Toronto, GTA, consultation, occupational therapy services">
     <meta name="author" content="Fernanda Da Silva, OT Reg. (Ont.)">
     <meta name="robots" content="index, follow">
@@ -40,18 +40,40 @@
             </div>
         </section>
 
-        <!-- 2. Contact Methods (2-Column Hairline Grid) -->
-        <section class="editorial-band-cream" aria-label="Contact options">
+        <!-- 2. Contact Methods (3-Column Hairline Grid) -->
+        <section class="editorial-band-cream editorial-contact-band" aria-label="Contact options">
             <div class="editorial-container">
                 <div class="editorial-contact-grid">
                     <article class="editorial-contact-item">
+                        <span class="editorial-eyebrow">Online Scheduling</span>
+                        <h2>Book Free Consultation</h2>
+                        <div class="editorial-contact-primary">
+                            <iframe src="https://fernandaot.janeapp.com/embed/book_online"
+                                    title="Book Free Consultation with Jane"
+                                    frameborder="0"
+                                    scrolling="no"
+                                    width="177"
+                                    height="28"></iframe>
+                        </div>
+                        <p class="editorial-contact-desc">
+                            Schedule your complimentary <strong>20-minute consultation</strong> directly online via Jane.
+                        </p>
+                    </article>
+
+                    <article class="editorial-contact-item">
                         <span class="editorial-eyebrow">Direct Message</span>
                         <h2>Email</h2>
-                        <p class="editorial-contact-primary">
+                        <div class="editorial-contact-primary editorial-email-row">
                             <a href="mailto:hello@fernandaot.com" class="editorial-link">hello@fernandaot.com</a>
-                        </p>
+                            <button type="button" class="editorial-copy-btn" data-copy-email="hello@fernandaot.com" aria-label="Copy email address hello@fernandaot.com" title="Copy email">
+                                <svg class="copy-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
                         <p class="editorial-contact-desc">
-                            Email is the <strong>best way to reach us</strong> for referrals, consultations, and inquiries. We typically respond within <strong>24&ndash;48 hours</strong> during business days.
+                            Email is <strong>best for inquiries</strong>. We typically respond within <strong>24&ndash;48 hours</strong> during business days.
                         </p>
                     </article>
 
@@ -76,5 +98,26 @@
     </footer>
 
     <script src="js/header-component.js"></script>
+    <script>
+        (function () {
+            const copyBtn = document.querySelector('[data-copy-email]');
+            if (!copyBtn) return;
+            const copySvg = copyBtn.innerHTML;
+            const checkSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+            copyBtn.addEventListener('click', function () {
+                const email = copyBtn.getAttribute('data-copy-email');
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(email).then(function () {
+                        copyBtn.innerHTML = checkSvg;
+                        copyBtn.setAttribute('title', 'Copied!');
+                        setTimeout(function () {
+                            copyBtn.innerHTML = copySvg;
+                            copyBtn.setAttribute('title', 'Copy email');
+                        }, 2000);
+                    });
+                }
+            });
+        })();
+    </script>
 </body>
 </html>

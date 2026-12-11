@@ -16,7 +16,7 @@
 @import url('./components.css');
 
 /* Page-Specific Styles - Unique page layouts */
-@import url('./pages.css');
+@import url('./pages.css?v=2');
 
 /* Additional page-specific styles that weren't covered in the modules */
 
